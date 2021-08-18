@@ -1,0 +1,5 @@
+image::https://github.com/ehne/PyNode-Next/blob/main/assets/card.png[]
+
+Hello, welcome to the PyNode Next wiki.
+
+This is where various examples will be stored.
